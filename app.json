@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "LinguaMind",
+    "slug": "linguamind",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "linguamind",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1220"
+    },
+    "android": {
+      "package": "com.linguamind.app",
+      "versionCode": 1,
+      "minSdkVersion": 26,
+      "targetSdkVersion": 35,
+      "compileSdkVersion": 35,
+      "userInterfaceStyle": "dark",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B1220"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE"
+      ]
+    },
+    "plugins": [
+      "expo-dev-client",
+      "expo-status-bar"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "53fe638e-3b28-44a6-be9f-bd276bfb4255"
+      }
+    },
+    "owner": "quareebulahi"
+  }
+}

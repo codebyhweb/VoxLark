@@ -1,0 +1,69 @@
+{
+  "name": "linguamind",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "prebuild": "expo prebuild --platform android",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.test.json",
+    "test": "jest --runInBand",
+    "lint": "eslint . --ext .ts,.tsx"
+  },
+  "expo": {
+    "autolinking": {
+      "nativeModulesDir": "./modules"
+    }
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-navigation/native": "^7.1.9",
+    "@react-navigation/native-stack": "^7.3.13",
+    "expo": "~58.0.21",
+    "expo-application": "~58.1.2",
+    "expo-dev-client": "~58.0.17",
+    "expo-file-system": "~58.0.13",
+    "expo-status-bar": "~58.0.4",
+    "expo-system-ui": "~58.0.7",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-gesture-handler": "~3.3.0",
+    "react-native-safe-area-context": "~5.10.1",
+    "react-native-screens": "~4.30.0",
+    "react-native-svg": "15.16.0"
+  },
+  "devDependencies": {
+    "@types/jest": "30.0.0",
+    "@types/node": "^26.6.6",
+    "@types/react": "~19.3.0",
+    "babel-preset-expo": "^58.0.22",
+    "jest": "~30.5.2",
+    "jest-expo": "~58.0.13",
+    "ts-jest": "^29.4.15",
+    "typescript": "~6.0.3"
+  },
+  "jest": {
+    "projects": [
+      {
+        "displayName": "logic",
+        "preset": "ts-jest",
+        "testEnvironment": "node",
+        "testMatch": [
+          "<rootDir>/__tests__/unit/**/*.test.ts"
+        ],
+        "moduleNameMapper": {
+          "^expo-file-system(/legacy)?$": "<rootDir>/__tests__/mocks/expo-file-system.ts"
+        },
+        "transform": {
+          "^.+\\.tsx?$": [
+            "ts-jest",
+            {
+              "tsconfig": "<rootDir>/tsconfig.test.json"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

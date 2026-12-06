@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": ["jest", "node"],
+    "noEmit": true
+  },
+  "include": ["__tests__/**/*.ts", "app/**/*.ts", "app/**/*.tsx", "modules/**/*.ts"],
+  "exclude": ["node_modules", "android"]
+}

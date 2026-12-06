@@ -1,0 +1,30 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'com.linguamind.speech'
+version = '1.0.0'
+
+android {
+  namespace "com.linguamind.speech"
+  defaultConfig {
+    versionCode 1
+    versionName "1.0.0"
+  }
+}
+
+// NOTE ON sherpa-onnx
+// -------------------
+// Phase 1 does NOT link a recogniser library yet. The native module in this
+// folder implements the complete capture / segmentation / lifecycle pipeline
+// and the recogniser boundary (`RecognizerBridge`). Plugging in sherpa-onnx is
+// a single dependency + one class body change, documented in
+// docs/MODEL_COMPATIBILITY.md and README.md ("Native speech engine").
+//
+// Keeping the dependency out until it is verified on a real device means the
+// app can never *claim* offline recognition while silently falling back to an
+// online recogniser.
+dependencies {
+  implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0'
+}

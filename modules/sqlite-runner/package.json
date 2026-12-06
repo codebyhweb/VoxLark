@@ -1,0 +1,8 @@
+{
+  "name": "linguamind-sqlite-runner",
+  "version": "1.0.0",
+  "description": "Minimal Android SQLite bridge for LinguaMind",
+  "main": "index.ts",
+  "private": true,
+  "license": "MIT"
+}

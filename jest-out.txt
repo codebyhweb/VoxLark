@@ -1,0 +1,92 @@
+﻿node.exe : FAIL logic __tests__/unit/storagePaths.test.ts
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (FAIL logic __te...gePaths.test.ts 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  isSafeSegment
+    ÔêÜ accepts whisper_tiny_multilingual (3 ms)
+    ÔêÜ accepts silero_vad (3 ms)
+    ÔêÜ accepts a.b-c_1 (1 ms)
+    ÔêÜ rejects .. (1 ms)
+    ÔêÜ rejects ../etc (1 ms)
+    ÔêÜ rejects a/b
+    ÔêÜ rejects a\b
+    ÔêÜ rejects 
+    ├ù rejects . (2 ms)
+    ÔêÜ rejects a b
+    ÔêÜ rejects xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+    ÔêÜ rejects a;rm -rf /
+    ÔêÜ rejects con:$
+  safeJoin
+    ÔêÜ joins a plain filename inside the root (1 ms)
+    ÔêÜ normalises a root without a trailing slash
+    ÔêÜ rejects traversal candidate ../secret
+    ÔêÜ rejects traversal candidate a/../../b (1 ms)
+    ÔêÜ rejects traversal candidate /etc/passwd
+    ÔêÜ rejects traversal candidate a\b
+    ÔêÜ rejects traversal candidate .hidden
+    ÔêÜ rejects traversal candidate a b (1 ms)
+    ÔêÜ rejects traversal candidate 
+    ÔêÜ always keeps the result inside the root
+  sanitizeArchivePath
+    ÔêÜ splits a normal nested path (1 ms)
+    ÔêÜ handles windows separators (1 ms)
+    ÔêÜ rejects unsafe ../../etc/passwd
+    ÔêÜ rejects unsafe dir/../../x
+    ÔêÜ rejects unsafe /abs/path
+    ├ù rejects unsafe a/ (3 ms)
+    ÔêÜ rejects unsafe a b/c (1 ms)
+  isTrustedUrl
+    ÔêÜ accepts https (1 ms)
+    ÔêÜ rejects http://example.com/x
+    ÔêÜ rejects ftp://example.com/x
+    ÔêÜ rejects file:///etc/passwd
+    ÔêÜ rejects javascript:alert(1)
+    ÔêÜ rejects not a url (1 ms)
+
+  ÔùÅ isSafeSegment ÔÇ║ rejects .
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+    [0m [90m 28 |[39m     [32m'con:$'[39m[33m,[39m
+     [90m 29 |[39m   ])([32m'rejects %s'[39m[33m,[39m (value) 
+[33m=>[39m {
+    [31m[1m>[22m[39m[90m 30 |[39m     
+expect(isSafeSegment(value))[33m.[39mtoBe([36mfalse[39m)[33m;[39m
+     [90m    |[39m                                  [31m[1m^[22m[39m
+     [90m 31 |[39m   })[33m;[39m
+     [90m 32 |[39m })[33m;[39m
+     [90m 33 |[39m[0m
+
+      at __tests__/unit/storagePaths.test.ts:30:34
+
+  ÔùÅ sanitizeArchivePath ÔÇ║ rejects unsafe a/
+
+    expect(received).toBeNull()
+
+    Received: ["a"]
+
+    [0m [90m 72 |[39m     [32m'rejects unsafe %s'[39m[33m,[39m
+     [90m 73 |[39m     (value) [33m=>[39m {
+    [31m[1m>[22m[39m[90m 74 |[39m       
+expect(sanitizeArchivePath(value))[33m.[39mtoBeNull()[33m;[39m
+     [90m    |[39m                                          
+[31m[1m^[22m[39m
+     [90m 75 |[39m     }[33m,[39m
+     [90m 76 |[39m   )[33m;[39m
+     [90m 77 |[39m })[33m;[39m[0m
+
+      at __tests__/unit/storagePaths.test.ts:74:42
+
+Test Suites: 1 failed, 1 total
+Tests:       2 failed, 34 passed, 36 total
+Snapshots:   0 total
+Time:        5.152 s, estimated 7 s
+Ran all test suites matching /__tests__\\unit\\storagePaths.test.ts/i.
