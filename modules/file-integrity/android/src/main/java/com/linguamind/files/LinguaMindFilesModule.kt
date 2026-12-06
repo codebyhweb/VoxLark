@@ -1,4 +1,4 @@
-package com.linguamind.files
+package com.voxlark.files
 
 import expo.modules.kotlin.Promise
 import expo.modules.kotlin.modules.Module
@@ -21,10 +21,10 @@ import java.security.MessageDigest
  *  - Only `.tar.bz2` archives are accepted; the extractor is Apache Commons
  *    Compress driven from Kotlin (`OrgApache`) below.
  */
-class LinguaMindFilesModule : Module() {
+class VoxLarkFilesModule : Module() {
 
   override fun definition() = ModuleDefinition {
-    Name("LinguaMindFiles")
+    Name("VoxLarkFiles")
 
     AsyncFunction("sha256") { path: String, promise: Promise ->
       try {

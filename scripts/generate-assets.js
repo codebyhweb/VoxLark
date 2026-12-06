@@ -91,7 +91,7 @@ function blend(pixels, size, x, y, color, alpha) {
 }
 
 /**
- * Draws the LinguaMind mark: a rounded card with a speech-bubble glyph made of
+ * Draws the VoxLark mark: a rounded card with a speech-bubble glyph made of
  * four vertical waveform bars in brand green.
  */
 function drawMark(pixels, size, scale = 0.62, transparentBg = false) {

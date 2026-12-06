@@ -161,7 +161,7 @@ export function HomeScreen({ navigation }: { navigation: NavigationProp }) {
         />
 
         <Text style={styles.footnote}>
-          LinguaMind works entirely on your device. No audio is uploaded and no accounts are required.
+          VoxLark works entirely on your device. No audio is uploaded and no accounts are required.
         </Text>
       </ScrollView>
     </SafeAreaView>

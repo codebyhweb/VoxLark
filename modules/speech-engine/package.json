@@ -1,7 +1,7 @@
 {
   "name": "linguaMind-speech",
   "version": "1.0.0",
-  "description": "Offline speech recognition engine (sherpa-onnx) for LinguaMind",
+  "description": "Offline speech recognition engine (sherpa-onnx) for VoxLark",
   "main": "index.ts",
   "private": true,
   "license": "Apache-2.0"

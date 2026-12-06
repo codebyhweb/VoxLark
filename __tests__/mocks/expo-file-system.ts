@@ -1,5 +1,5 @@
 module.exports = {
-  documentDirectory: 'file:///data/user/0/com.linguamind.app/files/',
+  documentDirectory: 'file:///data/user/0/com.voxlark.app/files/',
   getInfoAsync: async () => ({ exists: false }),
   makeDirectoryAsync: async () => undefined,
   readDirectoryAsync: async () => [],

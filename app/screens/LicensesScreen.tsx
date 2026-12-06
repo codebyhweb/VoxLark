@@ -47,7 +47,7 @@ export function LicensesScreen({ navigation }: { navigation: NavigationProp }) {
       <ScrollView contentContainerStyle={styles.content}>
         <ScreenHeader
           title="Licences"
-          subtitle="Third-party components bundled with LinguaMind"
+          subtitle="Third-party components bundled with VoxLark"
           right={<PrimaryButton label="Back" variant="ghost" fullWidth={false} onPress={() => navigation.goBack()} style={styles.back} />}
         />
         {LICENSES.map((item) => (

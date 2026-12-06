@@ -1,12 +1,12 @@
-package com.linguamind.files
+package com.voxlark.files
 
 import expo.modules.kotlin.modules.Module
 import expo.modules.kotlin.modules.ModuleDefinition
 
-class LinguaMindFilesPackage : Module() {
+class VoxLarkFilesPackage : Module() {
   override fun definition() = ModuleDefinition {
-    Name("LinguaMindFilesPackage")
+    Name("VoxLarkFilesPackage")
 
-    Modules(LinguaMindFilesModule::class)
+    Modules(VoxLarkFilesModule::class)
   }
 }

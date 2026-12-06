@@ -1,5 +1,5 @@
 /**
- * TypeScript surface of the LinguaMindSpeech native module.
+ * TypeScript surface of the VoxLarkSpeech native module.
  *
  * Every method rejects with a `SpeechError`-shaped object
  * ({ code, message }) where `code` is one of the SpeechErrorCode values.
@@ -57,7 +57,7 @@ export interface NativeRecognitionEvent {
  * Events emitted by the native speech module. Declaring them lets
  * `EventEmitter` type `addListener` correctly on the TypeScript side.
  */
-export type LinguaMindSpeechEvents = {
+export type VoxLarkSpeechEvents = {
   onFinal: (event: NativeRecognitionEvent) => void;
   onPartial: (event: NativeRecognitionEvent) => void;
   onLevel: (event: { rms: number }) => void;
@@ -65,7 +65,7 @@ export type LinguaMindSpeechEvents = {
   onError: (event: NativeError) => void;
 };
 
-export interface LinguaMindSpeechModule {
+export interface VoxLarkSpeechModule {
   isAvailable(): Promise<boolean>;
   loadModel(paths: EnginePaths, options: EngineOptions): Promise<EngineInitResult>;
   unloadModel(): Promise<void>;

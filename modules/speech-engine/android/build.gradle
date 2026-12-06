@@ -3,11 +3,11 @@ plugins {
   id 'expo-module-gradle-plugin'
 }
 
-group = 'com.linguamind.speech'
+group = 'com.voxlark.speech'
 version = '1.0.0'
 
 android {
-  namespace "com.linguamind.speech"
+  namespace "com.voxlark.speech"
   defaultConfig {
     versionCode 1
     versionName "1.0.0"

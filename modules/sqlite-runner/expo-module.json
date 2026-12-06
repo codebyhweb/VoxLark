@@ -1,5 +1,5 @@
 {
-  "name": "LinguaMindSqlite",
+  "name": "VoxLarkSqlite",
   "version": "1.0.0",
-  "description": "Minimal Android SQLite module for LinguaMind"
+  "description": "Minimal Android SQLite module for VoxLark"
 }

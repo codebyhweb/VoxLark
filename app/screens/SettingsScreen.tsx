@@ -67,7 +67,7 @@ export function SettingsScreen({ navigation }: { navigation: NavigationProp }) {
       <ScrollView contentContainerStyle={styles.content}>
         <ScreenHeader
           title="Settings"
-          subtitle={`LinguaMind ${APP_VERSION} · all processing stays on this device`}
+          subtitle={`VoxLark ${APP_VERSION} · all processing stays on this device`}
           right={<PrimaryButton label="Back" variant="ghost" fullWidth={false} onPress={() => navigation.goBack()} style={styles.back} />}
         />
 

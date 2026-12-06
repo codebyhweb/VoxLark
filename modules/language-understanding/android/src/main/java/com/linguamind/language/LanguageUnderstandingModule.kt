@@ -1,4 +1,4 @@
-package com.linguamind.language
+package com.voxlark.language
 
 import android.app.ActivityManager
 import android.content.ClipData
@@ -37,7 +37,7 @@ class LanguageUnderstandingModule : Module() {
   private val ttsLock = Any()
 
   override fun definition() = ModuleDefinition {
-    Name("LinguaMindLanguageModel")
+    Name("VoxLarkLanguageModel")
 
     AsyncFunction("isAvailable") {
       true
@@ -182,7 +182,7 @@ class LanguageUnderstandingModule : Module() {
       val context = appContext.reactContext ?: error("The app is still starting.")
       withContext(Dispatchers.Main) {
         val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-        clipboard.setPrimaryClip(ClipData.newPlainText("LinguaMind reply", text))
+        clipboard.setPrimaryClip(ClipData.newPlainText("VoxLark reply", text))
       }
       null
     }

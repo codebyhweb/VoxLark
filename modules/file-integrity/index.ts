@@ -1,4 +1,4 @@
-export interface LinguaMindFilesModule {
+export interface VoxLarkFilesModule {
   /** Lowercase hex SHA-256 of the file at `path`. */
   sha256(path: string): Promise<string>;
   /** Extracts a .tar.bz2 into `destination`, skipping unsafe entries. */

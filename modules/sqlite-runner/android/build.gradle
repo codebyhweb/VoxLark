@@ -3,11 +3,11 @@ plugins {
   id 'expo-module-gradle-plugin'
 }
 
-group = 'com.linguamind.sqlite'
+group = 'com.voxlark.sqlite'
 version = '1.0.0'
 
 android {
-  namespace "com.linguamind.sqlite"
+  namespace "com.voxlark.sqlite"
   defaultConfig {
     versionCode 1
     versionName "1.0.0"

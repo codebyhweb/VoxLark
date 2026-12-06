@@ -32,7 +32,7 @@ describe('isSafeSegment', () => {
 });
 
 describe('safeJoin', () => {
-  const root = 'file:///data/user/0/com.linguamind.app/files/models/whisper/';
+  const root = 'file:///data/user/0/com.voxlark.app/files/models/whisper/';
 
   it('joins a plain filename inside the root', () => {
     expect(safeJoin(root, 'tiny-tokens.txt')).toBe(`${root}tiny-tokens.txt`);

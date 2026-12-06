@@ -8,12 +8,12 @@ const isDev = typeof __DEV__ === 'undefined' ? false : __DEV__;
 
 export const log = {
   debug(...args: unknown[]) {
-    if (isDev) console.log('[LinguaMind]', ...args);
+    if (isDev) console.log('[VoxLark]', ...args);
   },
   warn(...args: unknown[]) {
-    console.warn('[LinguaMind]', ...args);
+    console.warn('[VoxLark]', ...args);
   },
   error(...args: unknown[]) {
-    console.error('[LinguaMind]', ...args);
+    console.error('[VoxLark]', ...args);
   },
 };

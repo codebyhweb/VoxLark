@@ -10,7 +10,7 @@ export interface LanguageModelMemoryInfo {
   lowMemory: boolean;
 }
 
-export interface LinguaMindLanguageModelModule {
+export interface VoxLarkLanguageModelModule {
   isAvailable(): Promise<boolean>;
   loadModel(modelPath: string): Promise<LanguageModelLoadResult>;
   generate(prompt: string, maxOutputTokens: number): Promise<string>;

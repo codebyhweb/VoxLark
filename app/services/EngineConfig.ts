@@ -22,7 +22,7 @@ export async function buildEngineConfig(
 ): Promise<{ paths: EnginePaths; options: EngineOptions }> {
   const entry = findManifestEntry(modelId);
   if (!entry) {
-    throw new AppError('UNSUPPORTED_MODEL', 'This model is not supported by this version of LinguaMind.');
+    throw new AppError('UNSUPPORTED_MODEL', 'This model is not supported by this version of VoxLark.');
   }
   const installed = await getModel(modelId);
   if (!installed || installed.status !== 'installed') {

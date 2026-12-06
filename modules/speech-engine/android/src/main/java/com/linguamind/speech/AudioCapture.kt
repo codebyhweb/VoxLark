@@ -1,4 +1,4 @@
-package com.linguamind.speech
+package com.voxlark.speech
 
 import android.content.Context
 import android.media.AudioFormat

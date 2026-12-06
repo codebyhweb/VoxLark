@@ -1,6 +1,6 @@
 {
   "platforms": ["android"],
   "android": {
-    "modules": ["com.linguamind.files.LinguaMindFilesModule"]
+    "modules": ["com.voxlark.files.VoxLarkFilesModule"]
   }
 }

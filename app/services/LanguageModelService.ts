@@ -5,17 +5,17 @@ import { getModel } from '../database/modelsRepository';
 import type {
   LanguageModelLoadResult,
   LanguageModelMemoryInfo,
-  LinguaMindLanguageModelModule,
+  VoxLarkLanguageModelModule,
 } from '../../modules/language-understanding';
 import { ModelManager } from './ModelManager';
 import { safeJoin } from './StorageManager';
 
 // Expo modules live in Expo's registry, not React Native's `NativeModules`.
-const native = requireOptionalNativeModule<LinguaMindLanguageModelModule>(
-  'LinguaMindLanguageModel',
+const native = requireOptionalNativeModule<VoxLarkLanguageModelModule>(
+  'VoxLarkLanguageModel',
 );
 
-function requireNative(): LinguaMindLanguageModelModule {
+function requireNative(): VoxLarkLanguageModelModule {
   if (!native) throw new Error('The offline language model runtime is not included in this Android build.');
   return native;
 }

@@ -3,14 +3,14 @@ import type {
   EngineInitResult,
   EngineOptions,
   EnginePaths,
-  LinguaMindSpeechEvents,
-  LinguaMindSpeechModule,
+  VoxLarkSpeechEvents,
+  VoxLarkSpeechModule,
   NativeError,
   NativeRecognitionEvent,
 } from '../../modules/speech-engine';
 
 // Expo modules live in Expo's registry, not React Native's `NativeModules`.
-const native = requireOptionalNativeModule<LinguaMindSpeechModule>('LinguaMindSpeech');
+const native = requireOptionalNativeModule<VoxLarkSpeechModule>('VoxLarkSpeech');
 
 export class SpeechUnavailableError extends Error {
   constructor(message: string) {
@@ -19,7 +19,7 @@ export class SpeechUnavailableError extends Error {
   }
 }
 
-function requireNative(): LinguaMindSpeechModule {
+function requireNative(): VoxLarkSpeechModule {
   if (!native) {
     throw new SpeechUnavailableError(
       'The offline speech engine is not present in this build. Create a development build (npx expo run:android).',
@@ -77,7 +77,7 @@ export const SpeechRecognition = {
     if (!native) return () => undefined;
     // Since Expo SDK 52 the native module object itself is the EventEmitter,
     // so it only needs to be narrowed to the declared events map.
-    const emitter = native as unknown as EventEmitter<LinguaMindSpeechEvents>;
+    const emitter = native as unknown as EventEmitter<VoxLarkSpeechEvents>;
     const subs: { remove: () => void }[] = [];
 
     if (handlers.onFinal) subs.push(emitter.addListener('onFinal', handlers.onFinal));

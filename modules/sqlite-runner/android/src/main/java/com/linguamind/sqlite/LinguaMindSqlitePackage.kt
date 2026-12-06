@@ -1,12 +1,12 @@
-package com.linguamind.sqlite
+package com.voxlark.sqlite
 
 import expo.modules.kotlin.modules.Module
 import expo.modules.kotlin.modules.ModuleDefinition
 
-class LinguaMindSqlitePackage : Module() {
+class VoxLarkSqlitePackage : Module() {
   override fun definition() = ModuleDefinition {
-    Name("LinguaMindSqlitePackage")
+    Name("VoxLarkSqlitePackage")
 
-    Modules(LinguaMindSqliteModule::class)
+    Modules(VoxLarkSqliteModule::class)
   }
 }

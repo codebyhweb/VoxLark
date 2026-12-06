@@ -1,6 +1,6 @@
 {
   "platforms": ["android"],
   "android": {
-    "modules": ["com.linguamind.speech.LinguaMindSpeechModule"]
+    "modules": ["com.voxlark.speech.VoxLarkSpeechModule"]
   }
 }

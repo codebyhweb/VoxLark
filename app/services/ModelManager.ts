@@ -7,7 +7,7 @@ import type { DownloadProgress, InstalledModel, ModelManifestEntry } from '../ty
 import { AppError } from '../utils/errors';
 import { log } from '../utils/log';
 import { uuidv4 } from '../utils/uuid';
-import type { LinguaMindFilesModule } from '../../modules/file-integrity';
+import type { VoxLarkFilesModule } from '../../modules/file-integrity';
 import {
   ROOT_DIR,
   archiveFilePath,
@@ -32,7 +32,7 @@ import {
  *  - The artifact is hashed with SHA-256 (native, streaming) and compared to
  *    the pinned manifest digest before anything is extracted.
  *  - A mismatched digest deletes the artifact and marks the model corrupt.
- *  - Extraction refuses unsafe archive entries (see LinguaMindFiles).
+ *  - Extraction refuses unsafe archive entries (see VoxLarkFiles).
  *  - Only manifest-listed files are kept in the model directory.
  *  - A model is recorded as installed only after every file exists at its
  *    expected size.
@@ -42,19 +42,19 @@ import {
 type ProgressListener = (progress: DownloadProgress) => void;
 
 // Expo modules live in Expo's registry, not React Native's `NativeModules`.
-const files = requireOptionalNativeModule<LinguaMindFilesModule>('LinguaMindFiles');
+const files = requireOptionalNativeModule<VoxLarkFilesModule>('VoxLarkFiles');
 
 export interface ModelDownloadResult {
   ok: boolean;
   error?: AppError;
 }
 
-function manager(): LinguaMindFilesModule {
+function manager(): VoxLarkFilesModule {
   if (!files) {
     throw new AppError(
       'DOWNLOAD_FAILED',
       'Integrity checks are unavailable in this build. Rebuild the app.',
-      'LinguaMindFiles native module missing',
+      'VoxLarkFiles native module missing',
     );
   }
   return files;

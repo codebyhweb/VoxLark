@@ -1,4 +1,4 @@
-package com.linguamind.speech
+package com.voxlark.speech
 
 import java.io.File
 

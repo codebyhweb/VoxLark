@@ -1,7 +1,7 @@
 {
-  "name": "linguamind-sqlite-runner",
+  "name": "voxlark-sqlite-runner",
   "version": "1.0.0",
-  "description": "Minimal Android SQLite bridge for LinguaMind",
+  "description": "Minimal Android SQLite bridge for VoxLark",
   "main": "index.ts",
   "private": true,
   "license": "MIT"

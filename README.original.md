@@ -1,6 +1,6 @@
-# LinguaMind
+# VoxLark
 
-LinguaMind is an offline-first Android conversation assistant built with Expo, React Native, TypeScript, SQLite, and local native modules.
+VoxLark is an offline-first Android conversation assistant built with Expo, React Native, TypeScript, SQLite, and local native modules.
 
 ## Current Status
 
@@ -45,4 +45,4 @@ These checks do not compile the Android app or verify LiteRT-LM behavior on hard
 - Confirm whether the 4 GB device can run the selected model safely alongside the React Native app; compare a smaller alternative if memory headroom is insufficient.
 - Verify Arabic response grammar and uncertainty behavior with real model output. Unit tests cover boundaries and parsing only; they do not simulate model quality.
 
-Android TextToSpeech does not expose a general pause/resume API. LinguaMind currently offers play and stop, and rejects voices that require network access.
+Android TextToSpeech does not expose a general pause/resume API. VoxLark currently offers play and stop, and rejects voices that require network access.

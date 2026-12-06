@@ -1,4 +1,4 @@
-# LinguaMind
+# VoxLark
 
 > Offline-first Android conversation assistant with on-device speech and translation.
 
@@ -8,7 +8,7 @@
 
 ## Overview
 
-LinguaMind runs entirely on the phone: offline speech recognition, a small local language model for
+VoxLark runs entirely on the phone: offline speech recognition, a small local language model for
 interpretation, local storage and offline text-to-speech. Model downloads are content-addressed and
 verified with SHA-256 so a corrupted artifact can never be loaded.
 
@@ -33,7 +33,7 @@ verified with SHA-256 so a corrupted artifact can never be loaded.
 ## Project Structure
 
 ```
-LinguaMind/
+VoxLark/
 ├── `app/` — screens and navigation
 ├── `modules/` — native Kotlin speech module
 ├── `scripts/` — model fetch and verification
@@ -43,7 +43,7 @@ LinguaMind/
 ## Getting Started
 
 ```bash
-git clone https://github.com/codebyhweb/LinguaMind
+git clone https://github.com/codebyhweb/VoxLark
 ```
 
 ```

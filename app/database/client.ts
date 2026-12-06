@@ -31,7 +31,7 @@ type SqliteRunnerModule = {
 
 // Expo modules are registered in Expo's own registry, not on React Native's
 // legacy `NativeModules` bridge, so they must be resolved through expo-modules-core.
-const nativeRunner = requireOptionalNativeModule<SqliteRunnerModule>('LinguaMindSqlite');
+const nativeRunner = requireOptionalNativeModule<SqliteRunnerModule>('VoxLarkSqlite');
 
 let opened = false;
 
@@ -40,7 +40,7 @@ function runner(): SqliteRunnerModule {
     throw new DatabaseError(
       'E_DB_UNAVAILABLE',
       'Local storage is unavailable on this build.',
-      'LinguaMindSqlite native module is missing. Rebuild the development client.',
+      'VoxLarkSqlite native module is missing. Rebuild the development client.',
     );
   }
   return nativeRunner;

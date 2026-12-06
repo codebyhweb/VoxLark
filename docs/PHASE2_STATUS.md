@@ -21,7 +21,7 @@ Candidate: `litert-community/Qwen3-0.6B`, artifact `Qwen3-0.6B_dynamic_wi4b32_af
 - Artifact size: 344,671,744 bytes.
 - SHA-256: `03e7da1eb1108b50dffaa9bb52cc7bcbad2eb0c66ca990267f480c1e545d2856`.
 - License: Apache-2.0.
-- The model family claims multilingual support, but the LiteRT artifact card declares English. Arabic quality is not certified by that metadata and has not been evaluated in LinguaMind.
+- The model family claims multilingual support, but the LiteRT artifact card declares English. Arabic quality is not certified by that metadata and has not been evaluated in VoxLark.
 - The manifest's 3 GiB RAM estimate is a guardrail, not a measurement on the target device. Device compatibility is unknown.
 
 Source references:

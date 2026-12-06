@@ -1,4 +1,4 @@
-package com.linguamind.sqlite
+package com.voxlark.sqlite
 
 import android.content.Context
 import android.database.sqlite.SQLiteDatabase
@@ -17,11 +17,11 @@ import java.io.File
  * Database files live in the app-private `databases/` directory, which is
  * inaccessible to other applications on non-rooted devices.
  */
-class LinguaMindSqliteModule : Module() {
+class VoxLarkSqliteModule : Module() {
   private var database: SQLiteDatabase? = null
 
   override fun definition() = ModuleDefinition {
-    Name("LinguaMindSqlite")
+    Name("VoxLarkSqlite")
 
     AsyncFunction("open") { name: String, _version: Int, promise: Promise ->
       try {

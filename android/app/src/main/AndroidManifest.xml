@@ -27,8 +27,8 @@
         <action android:name="android.intent.action.VIEW"/>
         <category android:name="android.intent.category.DEFAULT"/>
         <category android:name="android.intent.category.BROWSABLE"/>
-        <data android:scheme="linguamind"/>
-        <data android:scheme="exp+linguamind"/>
+        <data android:scheme="voxlark"/>
+        <data android:scheme="exp+voxlark"/>
       </intent-filter>
     </activity>
   </application>

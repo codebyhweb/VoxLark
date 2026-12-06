@@ -1,5 +1,5 @@
 {
-  "name": "LinguaMindFiles",
+  "name": "VoxLarkFiles",
   "version": "1.0.0",
-  "description": "SHA-256 verification and safe archive extraction for LinguaMind"
+  "description": "SHA-256 verification and safe archive extraction for VoxLark"
 }

@@ -1,4 +1,4 @@
-package com.linguamind.speech
+package com.voxlark.speech
 
 import expo.modules.kotlin.Promise
 import expo.modules.kotlin.modules.Module
@@ -36,7 +36,7 @@ class OptionsRecord : Record {
  * Nothing here talks to the network. The recogniser is the only component that
  * ever sees audio, and it is released on stop/destroy.
  */
-class LinguaMindSpeechModule : Module() {
+class VoxLarkSpeechModule : Module() {
   private var recognizer: RecognizerBridge? = null
   private var modelPaths: ModelPaths? = null
   private var capture: AudioCapture? = null
@@ -47,7 +47,7 @@ class LinguaMindSpeechModule : Module() {
   private var sessionStartMs = 0L
 
   override fun definition() = ModuleDefinition {
-    Name("LinguaMindSpeech")
+    Name("VoxLarkSpeech")
 
     Events("onPartial", "onFinal", "onLevel", "onState", "onError")
 
@@ -269,7 +269,7 @@ class LinguaMindSpeechModule : Module() {
   private fun fail(code: String, message: String, t: Throwable) {
     sendEvent("onError", mapOf("code" to code, "message" to message))
     setState(SessionState.ERROR)
-    android.util.Log.e("LinguaMindSpeech", "$code: $message", t)
+    android.util.Log.e("VoxLarkSpeech", "$code: $message", t)
   }
 
   private fun errorCodeFor(t: Throwable): String = when {

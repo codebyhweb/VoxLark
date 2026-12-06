@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "LinguaMind",
-    "slug": "linguamind",
+    "name": "VoxLark",
+    "slug": "voxlark",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "scheme": "linguamind",
+    "scheme": "voxlark",
     "userInterfaceStyle": "dark",
     "newArchEnabled": true,
     "splash": {
@@ -14,7 +14,7 @@
       "backgroundColor": "#0B1220"
     },
     "android": {
-      "package": "com.linguamind.app",
+      "package": "com.voxlark.app",
       "versionCode": 1,
       "minSdkVersion": 26,
       "targetSdkVersion": 35,

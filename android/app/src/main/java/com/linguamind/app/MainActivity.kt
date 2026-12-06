@@ -1,4 +1,4 @@
-package com.linguamind.app
+package com.voxlark.app
 
 import android.os.Build
 import android.os.Bundle

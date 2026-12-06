@@ -179,7 +179,7 @@ export function ModelSetupScreen({ navigation }: { navigation: NavigationProp })
               <Text style={styles.modelName}>{VAD_MANIFEST.name}</Text>
               <Text style={styles.modelDesc}>
                 Detects phrase boundaries in noisy rooms ({formatBytes(VAD_MANIFEST.downloadSize)}). Without it,
-                LinguaMind uses a built-in energy detector.
+                VoxLark uses a built-in energy detector.
               </Text>
             </View>
           </View>

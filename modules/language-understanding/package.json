@@ -1,7 +1,7 @@
 {
-  "name": "linguamind-language-understanding",
+  "name": "voxlark-language-understanding",
   "version": "1.0.0",
-  "description": "Offline LiteRT-LM conversation understanding for LinguaMind",
+  "description": "Offline LiteRT-LM conversation understanding for VoxLark",
   "main": "index.ts",
   "private": true,
   "license": "Apache-2.0"

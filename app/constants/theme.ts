@@ -1,5 +1,5 @@
 /**
- * LinguaMind design system.
+ * VoxLark design system.
  *
  * Single source of truth for colour, spacing, typography and radii.
  * Everything is a plain React Native style value so it works with

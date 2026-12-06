@@ -18,7 +18,7 @@ export async function ensureMicrophonePermission(): Promise<MicPermission> {
       PermissionsAndroid.PERMISSIONS.RECORD_AUDIO,
       {
         title: 'Microphone access',
-        message: 'LinguaMind needs the microphone to recognise speech on your device.',
+        message: 'VoxLark needs the microphone to recognise speech on your device.',
         buttonPositive: 'Allow',
         buttonNegative: 'Not now',
       },

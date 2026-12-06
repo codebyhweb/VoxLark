@@ -1,12 +1,12 @@
-package com.linguamind.speech
+package com.voxlark.speech
 
 import expo.modules.kotlin.modules.Module
 import expo.modules.kotlin.modules.ModuleDefinition
 
-class LinguaMindSpeechPackage : Module() {
+class VoxLarkSpeechPackage : Module() {
   override fun definition() = ModuleDefinition {
-    Name("LinguaMindSpeechPackage")
+    Name("VoxLarkSpeechPackage")
 
-    Modules(LinguaMindSpeechModule::class)
+    Modules(VoxLarkSpeechModule::class)
   }
 }

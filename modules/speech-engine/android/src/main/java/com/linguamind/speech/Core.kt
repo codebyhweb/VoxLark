@@ -1,4 +1,4 @@
-package com.linguamind.speech
+package com.voxlark.speech
 
 /**
  * Lifecycle owned by the native side. The JS layer mirrors this in
